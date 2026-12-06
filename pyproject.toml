@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "motor-control"
+version = "0.1.0"
+description = "Dependency-free electric motor modelling and control: transforms, DC and PMSM models, FOC, SVPWM and six-step."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Emir Erdemir" }]
+keywords = ["motor-control", "pmsm", "dc-motor", "field-oriented-control", "svpwm", "bldc"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.scripts]
+motor-control = "motor_control.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/emirerdemir1/motor-control"
+
+[tool.setuptools]
+packages = ["motor_control"]
