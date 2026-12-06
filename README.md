@@ -319,6 +319,5 @@ Copyright (c) 2026 Emir Erdemir.
 
 ## Related repositories
 
-- [signal-lab](https://github.com/emirerdemir1/signal-lab)
-- [rlc-response](https://github.com/emirerdemir1/rlc-response)
-- [control-systems](https://github.com/emirerdemir1/control-systems)
+- [smps-design](https://github.com/emirerdemir1/smps-design)
+- [power-flow](https://github.com/emirerdemir1/power-flow)
